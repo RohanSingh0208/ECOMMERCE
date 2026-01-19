@@ -28,6 +28,20 @@ This project implements a **Mock Payment Gateway** to simulate real-world asynch
 
 ---
 
+## 📂 Project Structure
+
+com.example.ecommerce
+├── client      # Clients for external services (PaymentMock)
+├── config      # Configuration files (RestTemplate)
+├── controller  # REST API Endpoints
+├── dto         # Data Transfer Objects (Request/Response)
+├── model       # MongoDB Entities (User, Order, Product)
+├── repository  # Database Interfaces
+├── service     # Business Logic
+└── webhook     # Listeners for external callbacks
+
+---
+
 ## ⚙️ Setup & Installation
 
 ### 1. Prerequisites
