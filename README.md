@@ -29,7 +29,7 @@ This project implements a **Mock Payment Gateway** to simulate real-world asynch
 ---
 
 ## 📂 Project Structure
-
+```
 com.example.ecommerce
 ├── client      # Clients for external services (PaymentMock)
 ├── config      # Configuration files (RestTemplate)
@@ -39,7 +39,7 @@ com.example.ecommerce
 ├── repository  # Database Interfaces
 ├── service     # Business Logic
 └── webhook     # Listeners for external callbacks
-
+```
 ---
 
 ## ⚙️ Setup & Installation
